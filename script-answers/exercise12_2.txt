@@ -1,0 +1,183 @@
+Script started on Thu Sep 11 21:47:36 2025
+compinit:527: no such file or directory: /usr/local/share/zsh/site-functions/_mullvad
+/Users/vireakroth/.zshrc:125: command not found: conda
+[1m[7m%[27m[1m[0m                                                                                                                          
+ 
+]2;vireakroth@puns-mbp:~]1;~]7;file://puns-mbp/Users/vireakroth\
+[0m[27m[24m[J[01;32m➜  [36m~[00m [K[?1h=[?2004h
+
+[0m[27m[24m[J[01;32m➜  [36m~[00m [01;34mgit:([31mmain[34m) [33m✗[00m [Keecho ""h"e"l"l"o" "" [1C[?1l>[?2004l
+
+]2;echo "hello"]1;echohello
+[1m[7m%[27m[1m[0m                                                                                                                          
+ 
+]2;vireakroth@puns-mbp:~]1;~]7;file://puns-mbp/Users/vireakroth\
+[0m[27m[24m[J[01;32m➜  [36m~[00m [01;34mgit:([31mmain[34m) [33m✗[00m [K[?1h=[?2004hddockert   run -it  un bunto u  bash [?1l>[?2004l
+
+]2;docker run -it ubuntu bash]1;dockerUnable to find image 'ubuntu:latest' locally
+latest: Pulling from library/ubuntu
+
+[1A[2K
+cc43ec4c1381: Pulling fs layer 
+[1B[1A[2K
+cc43ec4c1381: Downloading [>                                                  ]  294.9kB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=>                                                 ]    598kB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=>                                                 ]  892.9kB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==>                                                ]  1.188MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===>                                               ]  1.782MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [====>                                              ]  2.376MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=====>                                             ]  2.961MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [======>                                            ]  3.842MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=======>                                           ]  4.436MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [========>                                          ]  4.731MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [========>                                          ]  5.026MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=========>                                         ]  5.329MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=========>                                         ]  5.624MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==========>                                        ]  5.927MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==========>                                        ]  6.222MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===========>                                       ]  6.812MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [============>                                      ]  7.115MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [============>                                      ]  7.406MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=============>                                     ]    7.7MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=============>                                     ]  7.995MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==============>                                    ]   8.29MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===============>                                   ]   8.88MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [================>                                  ]   9.47MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=================>                                 ]  10.06MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==================>                                ]  10.65MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==================>                                ]  10.94MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===================>                               ]  11.53MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [====================>                              ]  12.12MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=====================>                             ]  12.41MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [======================>                            ]  12.71MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [======================>                            ]     13MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=======================>                           ]  13.59MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [========================>                          ]  13.89MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [========================>                          ]  14.19MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=========================>                         ]  14.49MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=========================>                         ]  14.79MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==========================>                        ]  15.09MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==========================>                        ]  15.38MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===========================>                       ]  15.68MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===========================>                       ]  15.98MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [============================>                      ]  16.27MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [============================>                      ]  16.57MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=============================>                     ]  17.16MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==============================>                    ]  17.76MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===============================>                   ]  18.35MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [================================>                  ]  18.94MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=================================>                 ]  19.53MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==================================>                ]  20.13MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===================================>               ]  20.71MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [====================================>              ]  21.01MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [====================================>              ]   21.3MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=====================================>             ]   21.9MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [======================================>            ]  22.49MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=======================================>           ]  23.08MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=========================================>         ]  23.67MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==========================================>        ]  24.27MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===========================================>       ]  24.86MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [============================================>      ]  25.45MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=============================================>     ]  26.05MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [==============================================>    ]  26.64MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [===============================================>   ]  27.24MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [================================================>  ]  27.83MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Downloading [=================================================> ]  28.43MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Verifying Checksum 
+[1B[1A[2K
+cc43ec4c1381: Download complete 
+[1B[1A[2K
+cc43ec4c1381: Extracting [>                                                  ]  294.9kB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Extracting [============>                                      ]  7.078MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Extracting [==================>                                ]  10.62MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Extracting [===================================>               ]  20.35MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Extracting [=========================================>         ]  24.18MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Extracting [===============================================>   ]  27.13MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Extracting [==================================================>]  28.86MB/28.86MB
+[1B[1A[2K
+cc43ec4c1381: Pull complete 
+[1BDigest: sha256:9cbed754112939e914291337b5e554b07ad7c392491dba6daf25eef1332a22e8
+Status: Downloaded newer image for ubuntu:latest
+[?2004h]0;root@39321bf04cf6: /root@39321bf04cf6:/# [7mmkdir -p /usr/src/app[27mmkdir -p /usr/src/app
+[?2004l
+[?2004h]0;root@39321bf04cf6: /root@39321bf04cf6:/# echo   ''c'o'n's'o'l'e' '[1P'.'l'o'g' '[1P'('"'"'D'H'[1P'[1P'[1@H[1@e[1@l[1@l[1@o[1@ [1P[1@ [1@f[1@r[1@o[1@m[1@ [1@i[1@n[1@s[1@i[1@d[1@e[1@ [1P[1@ [1@t[1@h[1@e[1@ [1@c[1@o[1@n[1@t[1@a[1@i[1@n[1@e[1@r[1@ [1P[1@!")';'' > /U usr  /src  /app  /index =  .js  
+[?2004l
+[?2004h]0;root@39321bf04cf6: /root@39321bf04cf6:/# [Kexit  
+[?2004l
+exit
+[1m[7m%[27m[1m[0m                                                                                                                          
+ 
+]2;vireakroth@puns-mbp:~]1;~]7;file://puns-mbp/Users/vireakroth\
+[0m[27m[24m[J[01;32m➜  [36m~[00m [01;34mgit:([31mmain[34m) [33m✗[00m [K[?1h=[?2004heexit [?1l>[?2004l
+
+]2;exit]1;exit
+Script done on Thu Sep 11 21:53:03 2025
